@@ -82,19 +82,19 @@
     }
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261115.1",
+    "@cloudflare/workers-types": "^5.20261122.2",
     "@eslint/js": "^10.0.1",
     "@types/express": "^5.0.1",
     "@types/node": "^26.6.6",
-    "bun-types": "^1.2.0",
+    "bun-types": "^1.4.5",
     "eslint": "^10.15.0",
     "fastify": "^5.12.8",
     "globals": "^17.14.0",
-    "hono": "^4.13.18",
+    "hono": "^4.13.20",
     "itty-router": "^5.0.18",
     "tsup": "^9.0.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.73.0"
   },
   "type": "module"
 }
