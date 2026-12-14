@@ -5,14 +5,14 @@
     "": {
       "name": "@iocium/cloudflare-access-jwt",
       "devDependencies": {
-        "@cloudflare/workers-types": "^5.20261129.1",
+        "@cloudflare/workers-types": "^5.20261203.1",
         "@eslint/js": "^10.0.1",
         "@types/express": "^5.0.1",
         "@types/node": "^26.6.11",
         "bun-types": "^1.4.5",
         "eslint": "^10.16.0",
         "fastify": "^5.12.8",
-        "globals": "^17.14.0",
+        "globals": "^17.15.0",
         "hono": "^4.13.23",
         "itty-router": "^5.0.18",
         "tsup": "^9.0.0",
@@ -38,7 +38,7 @@
 
     "@cacheable/utils": ["@cacheable/utils@2.5.0", "", { "dependencies": { "hashery": "^1.5.1", "keyv": "^5.6.0" } }, "sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA=="],
 
-    "@cloudflare/workers-types": ["@cloudflare/workers-types@5.20261129.1", "", {}, "sha512-jBsVCaw85CI+Unqy3XTwWu/jdKeZaHX92plaSJ8Gh5qvNguOwyNqWYlwiJDDYjNEMv5hU2BCW0HuMKB6yisPgg=="],
+    "@cloudflare/workers-types": ["@cloudflare/workers-types@5.20261203.1", "", {}, "sha512-eGUKXCBOnUGtTbDp+9KgyGOjVsJzxA3tRVUOy9NPgrBc7r/uI8PVXwigRgO9jVXFlY2lp9UWpyIQKj0pT7wkmQ=="],
 
     "@esbuild/aix-ppc64": ["@esbuild/aix-ppc64@0.28.2", "", { "os": "aix", "cpu": "ppc64" }, "sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ=="],
 
@@ -350,7 +350,7 @@
 
     "glob-parent": ["glob-parent@6.0.2", "", { "dependencies": { "is-glob": "^4.0.3" } }, "sha512-XxwI8EOhVQgWp6iDL+3b0r86f4d6AX6zSU55HfB4ydCEuXLXc5FcYeOu+nnGftS4TEju/11rt4KJPTMgbfmv4A=="],
 
-    "globals": ["globals@17.14.0", "", {}, "sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg=="],
+    "globals": ["globals@17.15.0", "", {}, "sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q=="],
 
     "hashery": ["hashery@1.5.1", "", { "dependencies": { "hookified": "^1.15.0" } }, "sha512-iZyKG96/JwPz1N55vj2Ie2vXbhu440zfUfJvSwEqEbeLluk7NnapfGqa7LH0mOsnDxTF85Mx8/dyR6HfqcbmbQ=="],
 
